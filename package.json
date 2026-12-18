@@ -35,6 +35,8 @@
   "overrides": {
     "archiver": {
       "readdir-glob": "4.0.0"
-    }
+    },
+    "semver@7.8.5": "7.8.6",
+    "minimatch@11.0.9": "11.0.10"
   }
 }
